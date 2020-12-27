@@ -17,7 +17,7 @@ dart2native main.dart -o <path>.exe
 ## Linux:
 Run on Terminal:
 ```console
-dart2native ./main.dart -k aot -o <path>
+dart2native ./main.dart -o <path>
 ```
 
 # 4. Launch game!
